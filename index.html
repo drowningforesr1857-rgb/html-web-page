@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #141e30, #243b55);
+            color: white;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background: rgba(0,0,0,0.5);
+            padding: 15px;
+        }
+
+        .navbar a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #00d4ff;
+        }
+
+        /* Section */
+        .section {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            margin: 20px auto;
+            padding: 20px;
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 10px;
+            background: #00d4ff;
+            color: black;
+            text-decoration: none;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Home -->
+    <div id="home" class="section">
+        <h1>My Portfolio</h1>
+        <p>[Write your intro here]</p>
+    </div>
+
+    <!-- About -->
+    <div id="about" class="section">
+        <h1>About Me</h1>
+        <p>[Write about yourself]</p>
+    </div>
+
+    <!-- Projects -->
+    <div id="projects" class="section">
+        <h1>My Projects</h1>
+
+        <div class="card">
+            <h3>Project 1</h3>
+            <p>[Project description]</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 2</h3>
+            <p>[Project description]</p>
+        </div>
+
+    </div>
+
+    <!-- Contact -->
+    <div id="contact" class="section">
+        <h1>Contact</h1>
+        <p>Email: [your email]</p>
+    </div>
+
+</body>
+</html>
